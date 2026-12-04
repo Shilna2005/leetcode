@@ -1,7 +1,8 @@
-select max(num) AS num
-from(
+select max(num) as num
+from (
     select num
-    from MyNumbers
+    from mynumbers
     group by num
-    having count(*)=1
-)as single_count;
+    having count(*) = 1
+) t
+;
